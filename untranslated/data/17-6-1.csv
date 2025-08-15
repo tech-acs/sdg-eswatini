@@ -1,0 +1,73 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0703
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.13609
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.32906
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.71782
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.30511
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.37168
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.44883
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.52502
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.60896
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.34192
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.87103
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.04369
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.29004
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.55281
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.1853
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.76366
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00449
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00774
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.17119
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.19234
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.23134
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.23578
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.24917
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00027
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00603
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.05618
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0735
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.02886
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.1527
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00027
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.92065
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,748,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.3618
+2008,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",772.0
+2009,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",1504.0
+2010,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",3658.0
+2011,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",8024.0
+2012,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",3429.0
+2013,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",4200.0
+2014,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",5100.0
+2015,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",6000.0
+2016,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",7000.0
+2017,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",15542.0
+2018,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",21871.0
+2019,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",24113.0
+2020,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",27314.0
+2021,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",30802.0
+2022,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",26637.0
+2023,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,None,NUMBER,2025-03-24T00:00:00,2023,"Increase in competition, network coverage and demand for faster broadband connectivity, consequently an increase in fixed wireless subscriptions and Fibre connectivity.",34007.0
+2007,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,49.0
+2008,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,85.0
+2010,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,1903.0
+2011,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,2150.0
+2012,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,2600.0
+2022,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,2874.0
+2023,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions due increase demand for fixed wireless connectivity.,3066.0
+2007,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,0.0
+2008,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,3.0
+2010,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,67.0
+2011,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,628.0
+2012,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,826.0
+2022,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,12541.0
+2023,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,increase in fixed wireless subscriptions and Fibre connectivity.,14184.0
+2009,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,an increase in demand for Fibre connectivity.,0.0
+2010,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,an increase in demand for Fibre connectivity.,0.0
+2011,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,an increase in demand for Fibre connectivity.,0.0
+2012,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,an increase in demand for Fibre connectivity.,3.0
+2022,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,an increase in demand for Fibre connectivity.,11222.0
+2023,A,0,Eswatini Communications Commission,IT_NET_BBNDN,748,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,an increase in demand for Fibre connectivity.,16757.0

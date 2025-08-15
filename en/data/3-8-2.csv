@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Kingdom of Eswatini, Household Income and Expenditure Survey, 2016- World Bank SSAPOV serie",SH_XPD_EARN10,748,PT,2024-12-03T00:00:00,2016,8.76
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Kingdom of Eswatini, Household Income and Expenditure Survey, 2016- World Bank SSAPOV serie",SH_XPD_EARN10,748,PT,2024-12-03T00:00:00,2016,5.0
+2000,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Kingdom of Eswatini, Household Income and Expenditure Survey, 2016- World Bank SSAPOV serie",SH_XPD_EARN25,748,PT,2024-12-03T00:00:00,2016,2.2
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Kingdom of Eswatini, Household Income and Expenditure Survey, 2016- World Bank SSAPOV serie",SH_XPD_EARN25,748,PT,2024-12-03T00:00:00,2016,1.29
